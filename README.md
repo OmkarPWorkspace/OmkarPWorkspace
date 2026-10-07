@@ -16,7 +16,7 @@ ISTQB-certified SDET with nearly 4 years of experience designing and scaling tes
 * 💬 **Areas of expertise:** Selenium, Cucumber BDD, TestNG, RestAssured, Postman, Azure DevOps, SQL
 * 📈 **Impact:** Automated 100+ business-critical test cases, reducing manual regression effort by 50–60%
 
----
+------------
 
 ## 🔗 Connect With Me
 
