@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 # Hi 👋, I'm Omkar Pujari
 ### SDET | QA Automation Engineer | UI & API Automation
@@ -92,6 +92,7 @@ ISTQB-certified SDET with 4+ years of experience designing and scaling test auto
 |---|---|
 | [AmazonBDD_R](https://github.com/OmkarPWorkspace/AmazonBDD_R) | BDD-based UI automation framework built with Selenium, Cucumber, and Java following the Page Object Model |
 | [Rest-assured-cucumber-automation](https://github.com/OmkarPWorkspace/Rest-assured-cucumber-automation) | API test automation framework combining RestAssured with Cucumber BDD for service-level testing |
+| [SauceDemo_PW_Project](https://github.com/OmkarPWorkspace/SauceDemo_PW_Project) | Playwright UI automation project built using JavaScript and Playwright Test |
 
 ---
 
@@ -126,5 +127,5 @@ ISTQB-certified SDET with 4+ years of experience designing and scaling test auto
 
 ## 🎓 Education
 
-**Bachelor of Engineering (B.E.)** — Savitribai Phule Pune University, Pune
+**Bachelor of Engineering (B.E.)** — Savitribai Phule Pune University, Pune  
 CGPA: 7.29 | 2021
