@@ -70,16 +70,6 @@ ISTQB-certified SDET with 4+ years of experience designing and scaling test auto
 
 ---
 
-## 🎭 Playwright Highlights
-
-* Engineered a **Playwright (JavaScript)** framework on the Playwright Test runner with **custom fixtures** and **web-first assertions**
-* Used **Codegen** and the **Trace Viewer** for faster script creation and debugging
-* Implemented **data-driven**, **parallel** and **cross-browser** testing to widen coverage and cut execution time
-* Applied **tags** to organise and selectively run test suites
-* Practised API testing with Playwright alongside my RestAssured/Postman work
-
----
-
 ## 🤖 AI-Driven Testing & Automation
 
 * Use **GitHub Copilot** and **ChatGPT** to speed up test script development, test case drafting and test data creation, and review and debug all AI-generated code before using it
