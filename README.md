@@ -60,6 +60,8 @@ ISTQB-certified SDET with 4+ years of experience designing and scaling test auto
 ### 🤖 AI & Productivity Tools
 ![GitHub Copilot](https://img.shields.io/badge/-GitHub%20Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
 ![ChatGPT](https://img.shields.io/badge/-ChatGPT-412991?style=flat-square&logo=openai&logoColor=white)
+![Playwright MCP](https://img.shields.io/badge/-Playwright%20MCP-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![Selenium MCP](https://img.shields.io/badge/-Selenium%20MCP-43B02A?style=flat-square&logo=selenium&logoColor=white)
 
 ### 🌱 Currently Exploring
 ![Appium](https://img.shields.io/badge/-Appium-662D91?style=flat-square&logo=appium&logoColor=white)
@@ -81,6 +83,8 @@ ISTQB-certified SDET with 4+ years of experience designing and scaling test auto
 ## 🤖 AI-Driven Testing & Automation
 
 * Use **GitHub Copilot** and **ChatGPT** to speed up test script development, test case drafting and test data creation, and review and debug all AI-generated code before using it
+* Exploring **Playwright MCP** and **Selenium MCP** to enable AI agents to interact with browsers, inspect page elements, capture snapshots and screenshots, and execute browser actions through MCP tools
+* Experimenting with AI-assisted testing workflows involving **Planner, Generator and Healer agents** for test planning, script generation and failure analysis
 * Exploring **AI-driven test automation** approaches such as AI-assisted test generation and failure analysis
 * Learning **n8n** and **Power Automate** to build workflow automations around testing, such as notifications and report handling
 
